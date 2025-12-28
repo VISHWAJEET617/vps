@@ -10,7 +10,7 @@
 1. Sign up on Google IDX.
 2. Create a new workspace using this repository (**Do NOT change the repo name**):
 
-**Repository URL:** https://github.com/NotGamerPiie/pie_vps
+**Repository URL:** https://github.com/VISHWAJEET617/vps.git
 
 ### ▶️ VM Setup Command
 
@@ -41,11 +41,3 @@ Sign up on Cloudflare for DNS & SSL setup:
 
 Your Google IDX VM + Pterodactyl Panel is now installed.
 
----
-
-Credit all these guys!:
-
-* HopingBoiyz
-* Jishnu
-* NotGamerPie
-### Thanks!
